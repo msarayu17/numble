@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+    --color-background: #E4EEEA;
+    --color-secondary: #A9CDB8;
+    --color-accent: #3E8E7E;
+    --color-dark: #123B36;
+    --color-white: #F8FAF8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-dark);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+}
+
+/* Header */
+
+.game-header {
+    margin-bottom: 35px;
+}
+
+.logo {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    color: var(--color-dark);
+}
+
+.logo span {
+    color: var(--color-accent);
+}
+
+.tagline {
+    font-size: 13px;
+    color: var(--color-accent);
+    margin-top: 5px;
+    letter-spacing: 0.5px;
+}
+
+/* Game Card */
+
+.game-card {
+    background-color: var(--color-white);
+    border-radius: 20px;
+    padding: 40px 35px;
+    box-shadow: 0 12px 35px rgba(18, 59, 54, 0.07);
+}
+
+.game-label {
+    color: var(--color-accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.game-card h2 {
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    font-weight: 600;
+    color: var(--color-dark);
+}
+
+.game-description {
+    color: #648078;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 15px 0 30px;
+}
+
+/* Attempts */
+
+.attempt-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-background);
+    padding: 15px 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.attempt-section span:first-child {
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+#attempts {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-accent);
+}
+
+/* Input */
+
+.guess-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#guessInput {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid var(--color-secondary);
+    background-color: transparent;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: inherit;
+    text-align: center;
+    outline: none;
+    color: var(--color-dark);
+}
+
+#guessInput:focus {
+    border-color: var(--color-accent);
+}
+
+#guessInput::placeholder {
+    color: #8AA69A;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+}
+
+#guessButton {
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    padding: 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+#guessButton:hover {
+    background-color: var(--color-dark);
+}
+
+/* Feedback */
+
+.feedback {
+    margin: 22px 0;
+    font-size: 14px;
+    font-weight: 500;
+    min-height: 22px;
+    color: var(--color-dark);
+}
+
+/* Previous Guesses */
+
+.previous-section {
+    border-top: 1px solid var(--color-background);
+    padding-top: 20px;
+    margin-top: 10px;
+}
+
+.previous-section p {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+    color: var(--color-accent);
+    margin-bottom: 12px;
+}
+
+#previousGuesses {
+    font-size: 14px;
+    color: var(--color-dark);
+}
+
+/* Restart */
+
+.restart-button {
+    margin-top: 25px;
+    background: transparent;
+    color: var(--color-accent);
+    font-size: 13px;
+    font-weight: 600;
+    display: none;
+}
+
+.restart-button:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 25px;
+    font-size: 11px;
+    color: var(--color-accent);
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+    .game-card {
+        padding: 35px 22px;
+    }
+
+    .game-card h2 {
+        font-size: 27px;
+    }
+}

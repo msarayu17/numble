@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Numble — One Number. Endless Guesses.</title>
+
+    <link rel="icon" type="image/png" href="favicon.png" sizes="512x512 px">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <!-- Game Header -->
+        <header class="game-header">
+            <h1 class="logo">numble<span>.</span></h1>
+            <p class="tagline">One Number. Endless Guesses.</p>
+        </header>
+
+        <!-- Game Content -->
+        <section class="game-card">
+
+            <p class="game-label">THE NUMBER GAME</p>
+
+            <h2>Think you can<br>read the numbers?</h2>
+
+            <p class="game-description">
+                I'm thinking of a number between 1 and 100.
+                Can you guess it?
+            </p>
+
+            <!-- Attempts -->
+            <div class="attempt-section">
+                <span>ATTEMPTS LEFT</span>
+                <span id="attempts">9</span>
+            </div>
+
+            <!-- Guess Input -->
+            <div class="guess-section">
+
+                <input type="number" id="guessInput" placeholder="Enter your guess" min="1" max="100">
+
+                <button id="guessButton">Make a guess</button>
+
+            </div>
+
+            <!-- Feedback -->
+            <div class="feedback" id="feedback">
+                Your first guess starts here.
+            </div>
+
+            <!-- Previous Guesses -->
+            <div class="previous-section">
+                <p>PREVIOUS GUESSES</p>
+                <div id="previousGuesses">—</div>
+            </div>
+
+            <!-- Restart Button -->
+            <button id="restartButton" class="restart-button">
+                Play again ↗
+            </button>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Made for the curious. © 2026 Numble.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
